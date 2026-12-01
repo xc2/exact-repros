@@ -1,0 +1,14 @@
+shape Probe
+  atImport: string
+  inSource: string
+  bound: string
+  direct: string
+
+component Repro
+  resource probe = probe() as shape Probe
+  view
+    main padding=16 gap=12 display="flex" flex-direction="column"
+      text `typeof fetch at import: ${probe.atImport}` testId="at-import"
+      text `typeof fetch in source: ${probe.inSource}` testId="in-source"
+      text `fetch bound at import: ${probe.bound}` testId="bound"
+      text `fetch in source: ${probe.direct}` testId="direct"

@@ -1,0 +1,10 @@
+component Repro
+  state show = false
+  action load
+    show = true
+  view
+    main padding=16 gap=12 display="flex" flex-direction="column"
+      button press=load testId="load"
+        text "Load image"
+      if show
+        image "https://avatars.githubusercontent.com/u/12504344" width=120 height=120 alt="Expo logo" testId="img"

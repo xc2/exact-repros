@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.tabs",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.tabs",
+    "name": "repro"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    }
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "0"
+    }
+  }
+}

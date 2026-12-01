@@ -1,0 +1,28 @@
+routes nav
+  tab one "/"
+  tab two "/two"
+  tab three "/three"
+  tab four "/four"
+  tab five "/five"
+  tab six "/six"
+
+component App
+  action pick(name: string)
+    nav = select(nav, name)
+  view
+    main viewport-fit="cover" navigationKey=`${top(nav).id}`
+      width="100%" height="100%" position="relative"
+      column position="absolute" inset=0
+        for t in nav.tabs key=t.name
+          column role="tabpanel" id=`panel-${t.name}` position="absolute" inset=0
+            for e in t.stack key=e.id
+              column navigationKey=`${e.id}` position="absolute" inset=0
+                padding=24 padding-bottom="calc(49px + var(--exact-safe-area-inset-bottom))"
+                text `tab ${e.name}` testId=`title-${e.name}`
+      row role="tablist" appearance="none" position="absolute" left=0 right=0 bottom=0
+        height="calc(49px + env(safe-area-inset-bottom))" box-sizing="border-box"
+        padding-bottom="env(safe-area-inset-bottom)" background-color="-exact-background" testId="tabs"
+        for t in nav.tabs key=t.name
+          button role="tab" aria-controls=`panel-${t.name}` aria-selected=(nav.tab == t.name) press=pick(t.name)
+            testId=`tab-${t.name}` flex=1 min-height=0 padding=0 appearance="none"
+            text t.name

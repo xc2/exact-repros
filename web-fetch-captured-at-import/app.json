@@ -1,0 +1,26 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.fetchcapture",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.fetchcapture",
+    "name": "repro"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "0"
+    }
+  }
+}

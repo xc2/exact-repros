@@ -6,5 +6,8 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`ios-geofence-monitor-name`](ios-geofence-monitor-name): expo/exact#2437
 - [`android-ota-bad-update-kept`](android-ota-bad-update-kept): Android keeps an update whose app.ts throws at load
 - [`ota-activate-native-call`](ota-activate-native-call): deliveryActivate() refuses an update when app.ts calls native.call while loading
+- [`ios-drawn-tablist-more`](ios-drawn-tablist-more): iOS puts tabs five and six of a drawn tablist under UIKit's More
+- [`android-remote-image-crash`](android-remote-image-crash): Android 14+ release build crashes on the first remote image (Cronet needs ACCESS_NETWORK_STATE)
+- [`web-fetch-captured-at-import`](web-fetch-captured-at-import): on the web, fetch kept at import is not callable
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.

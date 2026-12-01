@@ -1,0 +1,21 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.remoteimage",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.remoteimage",
+    "name": "repro"
+  },
+  "host": {
+    "web": {},
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}
