@@ -1,0 +1,38 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.otacrash",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.otacrash",
+    "name": "repro"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": [
+        "iphone"
+      ]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "A",
+      "android": "A"
+    },
+    "channels": {
+      "prod": "http://127.0.0.1:8782"
+    },
+    "signing": {
+      "key": "repro",
+      "keys": {
+        "repro": "0ugJOyUNN4T5QLG5fRULSZwwYUxGEzGFENZxyylJW8s="
+      }
+    }
+  }
+}

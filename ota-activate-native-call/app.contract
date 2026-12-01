@@ -1,0 +1,26 @@
+shape Delivery
+  seq: number
+  staged: bool
+  refusedReason: string
+
+shape Hello
+  text: string
+
+component Repro
+  resource delivery = exactDelivery() as shape Delivery
+  resource hello = loadHello() as shape Hello else empty()
+  action check
+    deliveryCheck()
+  action apply
+    deliveryActivate()
+  view
+    main testId="root" padding=16 gap=12 display="flex" flex-direction="column"
+      text "build 1" testId="label"
+      text `seq ${delivery.seq.toString()}` testId="seq"
+      text `native: ${hello.text}` testId="hello"
+      text `refused: ${delivery.refusedReason}` testId="refused"
+      button press=check testId="check"
+        text "Check for update"
+      if delivery.staged
+        button press=apply testId="apply"
+          text "Apply update"
