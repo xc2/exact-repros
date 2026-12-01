@@ -1,0 +1,11 @@
+{
+  "name": "repro",
+  "private": true,
+  "dependencies": {
+    "@apollo/client": "3.14.0",
+    "graphql": "15.7.2"
+  },
+  "overrides": {
+    "symbol-observable": "file:./symbol-observable"
+  }
+}

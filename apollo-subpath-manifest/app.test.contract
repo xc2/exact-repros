@@ -1,0 +1,2 @@
+test "the cache reads back what was written"
+  expect text "read" == "hello"

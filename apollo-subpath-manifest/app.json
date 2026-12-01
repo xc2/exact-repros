@@ -1,0 +1,20 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.repro",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.repro",
+    "name": "repro"
+  },
+  "host": {
+    "web": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

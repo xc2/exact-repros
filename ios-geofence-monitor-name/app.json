@@ -1,0 +1,28 @@
+{
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": [
+        "iphone",
+        "ipad"
+      ]
+    }
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "0"
+    }
+  },
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "repro",
+  "short_name": "repro",
+  "id": "com.example.repro",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.repro",
+    "name": "repro"
+  }
+}

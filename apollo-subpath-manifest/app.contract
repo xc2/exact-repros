@@ -1,0 +1,8 @@
+shape Read
+  text: string
+
+component Repro
+  resource read = cached() as shape Read
+  view
+    main testId="root"
+      text read.text testId="read"

@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "ios-geofence-monitor-name",
+      "dependencies": {
+        "@exact/geofencing": "file:.exact/checkout/packages/geofencing",
+      },
+    },
+  },
+  "packages": {
+    "@exact/geofencing": ["@exact/geofencing@file:.exact/checkout/packages/geofencing", {}],
+  }
+}
