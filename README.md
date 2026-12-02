@@ -11,5 +11,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`web-fetch-captured-at-import`](web-fetch-captured-at-import): on the web, fetch kept at import is not callable
 - [`column-reverse-scroll`](column-reverse-scroll): iOS and Android can't scroll a column-reverse scroll toward its start
 - [`android-field-font`](android-field-font): expo/exact#2684
+- [`android-route-gesture-bar`](android-route-gesture-bar): a route with `navigationBar="none"` isn't cleared of the bottom bar on Android
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.

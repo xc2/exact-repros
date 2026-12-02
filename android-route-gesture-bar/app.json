@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "routeinset",
+  "short_name": "routeinset",
+  "id": "com.example.routeinset",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.routeinset",
+    "name": "routeinset"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

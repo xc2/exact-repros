@@ -1,0 +1,26 @@
+routes nav
+  home "/"
+    page "/page"
+
+// Two routes of one stack, neither with a navigation bar. Each lays out a column over the whole route and pins a
+// button to its bottom with no margin. The host clears a route of its safe area, so the button should end where the
+// home indicator or the gesture bar begins.
+component Repro
+  action open
+    nav = push(nav, path("page"))
+  action back
+    nav = back(nav)
+  view
+    main viewport-fit="cover" navigationKey=`${top(nav).id}` navigationBack="back" width="100%" height="100%" position="relative"
+      for e in stack(nav) key=e.id
+        column navigationKey=`${e.id}` navigationBar="none" position="absolute" inset=0 display="flex" flex-direction="column"
+          box-sizing="border-box" padding-top="var(--exact-safe-area-inset-top)" background-color="#E8EEF5" testId=`route-${e.name}`
+          column flex=1 padding=24 gap=12
+            text (e.name == "home" ? "Root route" : "Pushed route") font-size=24 font-weight=600
+            text "navigationBar=\"none\". The pink button is the column's last child, with no margin. It should end above the gesture bar." font-size=16
+          if e.name == "home"
+            button press=open height=48 background-color="#FF3975" color="#FFFFFF" border-radius=0 testId="bottom-button"
+              text "Open the pushed route" color="#FFFFFF" font-size=16
+          else
+            button press=back height=48 background-color="#FF3975" color="#FFFFFF" border-radius=0 testId="bottom-button"
+              text "Back" color="#FFFFFF" font-size=16
