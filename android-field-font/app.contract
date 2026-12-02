@@ -1,0 +1,14 @@
+font "Lilt" = "assets/ExcitingLilt-Bold.ttf"
+
+component Repro
+  state name = "Ada Lovelace"
+  action edit(v: string)
+    name = v
+  view
+    main width="100%" height="100%" display="flex" flex-direction="column" gap=16 padding=24 box-sizing="border-box"
+      text "text, Lilt" font-size=14
+      text name font-family="Lilt" font-size=32 testId="text"
+      text "input, Lilt" font-size=14
+      input value=name input=edit font-family="Lilt" font-size=32 aria-label="input" testId="input"
+      text "textarea, Lilt" font-size=14
+      textarea value=name input=edit font-family="Lilt" font-size=32 rows=2 aria-label="textarea" testId="textarea"
