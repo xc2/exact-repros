@@ -1,0 +1,12 @@
+// Inside a scroll, two copies of the same row: a 20×20 picture on the left, a time on the right. The first row has
+// opacity 0.9, the second has none. Each time should read "1:50am".
+component Repro
+  view
+    main viewport-fit="cover" width="100%" height="100%" display="flex" flex-direction="column" background-color="#FFFFFF"
+      padding-top="var(--exact-safe-area-inset-top)" box-sizing="border-box"
+      scroll flex=1 min-height=0 overflow-y="auto"
+        column
+          for o in [0.9, 1] key=o
+            row padding="8px 20px 8px 24px" justify-content="space-between" opacity=o
+              image "assets/img/dot.webp" alt="" width=20 height=20
+              text "1:50am" font-size=14 line-height="21px" color="#6B7A86" testId=(o == 1 ? "plainTime" : "fadedTime")

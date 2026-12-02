@@ -1,0 +1,4 @@
+test "each time reads whole"
+  clock settle
+  expect text "fadedTime" == "1:50am"
+  expect text "plainTime" == "1:50am"

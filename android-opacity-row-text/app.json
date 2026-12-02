@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "opacityrow",
+  "short_name": "opacityrow",
+  "id": "com.example.opacityrow",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.opacityrow",
+    "name": "opacityrow"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}
