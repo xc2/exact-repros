@@ -10,6 +10,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`android-remote-image-crash`](android-remote-image-crash): Android 14+ release build crashes on the first remote image (Cronet needs ACCESS_NETWORK_STATE)
 - [`web-fetch-captured-at-import`](web-fetch-captured-at-import): on the web, fetch kept at import is not callable
 - [`column-reverse-scroll`](column-reverse-scroll): iOS and Android can't scroll a column-reverse scroll toward its start
-- [`android-field-font`](android-field-font): Android sets an input or textarea in the default face, not the app font
+- [`android-field-font`](android-field-font): expo/exact#2684
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.
