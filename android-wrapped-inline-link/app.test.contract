@@ -1,0 +1,5 @@
+test "a wrapped inline link is tapped"
+  expect text "result" == "closed"
+  tap "inlineLink"
+  clock settle
+  expect text "result" == "opened"

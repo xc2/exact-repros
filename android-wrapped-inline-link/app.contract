@@ -1,0 +1,11 @@
+component Wraplink
+  state opened = false
+  action open
+    opened = true
+  view
+    column testId="root" padding=24 gap=16
+      p font-size=14 line-height="18px" margin=0
+        text "Add your details in one step by "
+        text "entering the long link text here" text-decoration="underline" press=open testId="inlineLink"
+        text "."
+      text (opened ? "opened" : "closed") testId="result"
