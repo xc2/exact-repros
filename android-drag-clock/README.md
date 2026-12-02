@@ -9,3 +9,5 @@ bun exact.mjs test android
 
 The app is one scroller of 60 rows. The first test drags it and then moves the clock by 100 ms; it fails with
 `clock: the clock cannot go backwards (250 → 100)`. The second test settles the clock between drags and passes.
+
+Reported as expo/exact#2857.
