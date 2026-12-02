@@ -12,5 +12,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`column-reverse-scroll`](column-reverse-scroll): iOS and Android can't scroll a column-reverse scroll toward its start
 - [`android-field-font`](android-field-font): expo/exact#2684
 - [`android-route-gesture-bar`](android-route-gesture-bar): expo/exact#2691
+- [`android-drag-clock`](android-drag-clock): Android: `clock +N` after a scroller drag is refused, "the clock cannot go backwards"
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.

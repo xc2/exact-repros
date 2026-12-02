@@ -1,0 +1,13 @@
+test "a drag, then the clock moves on"
+  clock settle
+  tap "rows" drag 0 -1000
+  clock +100
+  expect tree has "row-20"
+
+test "a drag after a drag and a settle"
+  clock settle
+  tap "rows" drag 0 -1000
+  clock settle
+  tap "rows" drag 0 -1000
+  clock settle
+  expect tree has "row-30"
