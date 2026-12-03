@@ -1,0 +1,7 @@
+import type { Answer } from './app.contract.d.ts';
+
+export const grants = '';
+
+export const answer: Answer = (source) => {
+  throw new Error(`no source ${source}`);
+};

@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "fixedscroll",
+  "short_name": "fixedscroll",
+  "id": "com.example.fixedscroll",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.fixedscroll",
+    "name": "fixedscroll"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

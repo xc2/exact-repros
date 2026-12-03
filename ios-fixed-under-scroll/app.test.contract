@@ -1,0 +1,7 @@
+test "the overlay covers the rows and its close button takes the tap"
+  tap "show"
+  clock settle
+  expect tree has "overlay"
+  tap "close"
+  clock settle
+  expect tree missing "overlay"
