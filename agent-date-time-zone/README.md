@@ -26,3 +26,5 @@ Asia/Taipei (+08:00), Exact dcb8c641e:
 `time-zone "America/Los_Angeles"`. `test android` fails the two UTC tests and passes the Los Angeles one. With
 `bun exact.mjs agent android --time-zone <zone> tree`, `Europe/London` (18, 9) and `Asia/Tokyo` (2, 10) are
 followed, while `Etc/UTC` gives 1, 10 like `UTC`. On Android the `Intl` zone stays Asia/Taipei for every zone.
+
+Reported as expo/exact#2981.
