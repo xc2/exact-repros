@@ -1,0 +1,29 @@
+{
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": [
+        "iphone",
+        "ipad"
+      ]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "0"
+    }
+  },
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "twofinger",
+  "short_name": "twofinger",
+  "id": "com.example.twofinger",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.twofinger",
+    "name": "twofinger"
+  }
+}
