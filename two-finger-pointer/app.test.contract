@@ -1,0 +1,7 @@
+// One finger works on every host. Two fingers need a real second contact:
+// `bun exact.mjs agent ios --touch platform "tap pads fingers 2" "tap wide fingers 2" state`
+// on iOS, and real fingers (or sendevent) on Android; see README.md.
+test "one finger on a pad"
+  tap "left"
+  expect text "downs" == "pointerdown count: 1"
+  expect text "both" == "both held: no"

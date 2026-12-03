@@ -1,0 +1,55 @@
+// Two pads side by side and one wide pad below, each logging its own pointerdown,
+// pointerup and pointercancel with the event's pointerId. Put one finger on each
+// of the two pads and hold; then two fingers on the wide pad.
+component Repro
+  state log = ""
+  state left = 0
+  state right = 0
+  state downs = 0
+  action leftDown(e: PointerEvent)
+    left = e.pointerId
+    downs = downs + 1
+    log = `${log} down:left#${e.pointerId}`
+  action leftUp(e: PointerEvent)
+    left = 0
+    log = `${log} up:left#${e.pointerId}`
+  action leftCancel(e: PointerEvent)
+    left = 0
+    log = `${log} cancel:left#${e.pointerId}`
+  action rightDown(e: PointerEvent)
+    right = e.pointerId
+    downs = downs + 1
+    log = `${log} down:right#${e.pointerId}`
+  action rightUp(e: PointerEvent)
+    right = 0
+    log = `${log} up:right#${e.pointerId}`
+  action rightCancel(e: PointerEvent)
+    right = 0
+    log = `${log} cancel:right#${e.pointerId}`
+  action wideDown(e: PointerEvent)
+    downs = downs + 1
+    log = `${log} down:wide#${e.pointerId}`
+  action wideUp(e: PointerEvent)
+    log = `${log} up:wide#${e.pointerId}`
+  action wideCancel(e: PointerEvent)
+    log = `${log} cancel:wide#${e.pointerId}`
+  action clear
+    log = ""
+    downs = 0
+  view
+    main viewport-fit="cover" width="100%" height="100%" display="flex" flex-direction="column"
+      column padding="var(--exact-safe-area-inset-top) 16px 16px" gap=12
+        text "Hold one finger on each pad." font-size=18
+        row testId="pads" display="flex" justify-content="center"
+          box testId="left" width="9rem" height="9rem" border-width=2 border-style="solid" touch-action="none" pointerdown=leftDown pointerup=leftUp pointercancel=leftCancel
+            text (left > 0 ? `held #${left}` : "left") padding=8
+          box testId="right" width="9rem" height="9rem" border-width=2 border-style="solid" touch-action="none" pointerdown=rightDown pointerup=rightUp pointercancel=rightCancel
+            text (right > 0 ? `held #${right}` : "right") padding=8
+        row display="flex" justify-content="center"
+          box testId="wide" width="18rem" height="6rem" border-width=2 border-style="solid" touch-action="none" pointerdown=wideDown pointerup=wideUp pointercancel=wideCancel
+            text "one wide pad" padding=8
+        text `both held: ${left > 0 and right > 0 ? "yes" : "no"}` testId="both"
+        text `pointerdown count: ${downs}` testId="downs"
+        text `log:${log}` testId="log"
+        button press=clear testId="clear"
+          text "Clear"
