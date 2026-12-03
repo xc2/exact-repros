@@ -23,4 +23,4 @@ Exact 112be17f3, iPhone 16 Pro simulator (iOS 26.5), Android 16 emulator, Chromi
 | iOS, the same column without `routes` (no `navigationKey`) | passes |
 | iOS, with `navigationScroll` on the column, or in a pushed second route | fails the same way |
 
-Reported as expo/exact#TBD.
+Reported as expo/exact#3084.
