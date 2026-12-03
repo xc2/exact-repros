@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "web-map-inset",
+      "dependencies": {
+        "@exact/maps": "file:.exact/checkout/packages/maps",
+      },
+    },
+  },
+  "packages": {
+    "@exact/maps": ["@exact/maps@file:.exact/checkout/packages/maps", {}],
+  }
+}

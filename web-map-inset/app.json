@@ -1,0 +1,33 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "mapinset",
+  "short_name": "mapinset",
+  "id": "com.example.mapinset",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.mapinset",
+    "name": "mapinset"
+  },
+  "packages": {
+    "@exact/maps": {
+      "web": {
+        "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "attribution": "© OpenStreetMap contributors",
+        "maxZoom": 19
+      }
+    }
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    }
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

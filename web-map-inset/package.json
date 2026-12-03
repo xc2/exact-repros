@@ -1,0 +1,7 @@
+{
+  "name": "web-map-inset",
+  "private": true,
+  "dependencies": {
+    "@exact/maps": "file:.exact/checkout/packages/maps"
+  }
+}
