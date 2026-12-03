@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "agentdatezone",
+  "short_name": "agentdatezone",
+  "id": "com.example.agentdatezone",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.agentdatezone",
+    "name": "agentdatezone"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

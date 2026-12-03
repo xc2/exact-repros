@@ -1,0 +1,25 @@
+// A data module reads one fixed instant, 2025-08-09T17:53:31Z, with JS Date,
+// next to the session's own zone from exactTime().
+shape Probe
+  hours: number
+  date: number
+  offset: number
+  zone: string
+
+shape Time
+  timeZone: string
+  utcOffset: number
+
+component Repro
+  resource probe = probe(1754762011000) as shape Probe
+  resource time = exactTime() as shape Time
+  view
+    main viewport-fit="cover" width="100%" height="100%" display="flex" flex-direction="column"
+      column padding="var(--exact-safe-area-inset-top) 16px 16px" gap=8
+        text "2025-08-09T17:53:31Z" font-size=18
+        text `exactTime timeZone: ${time.timeZone}` testId="session-zone"
+        text `exactTime utcOffset: ${time.utcOffset}` testId="session-offset"
+        text `Date getHours: ${probe.hours}` testId="hours"
+        text `Date getDate: ${probe.date}` testId="date"
+        text `Date getTimezoneOffset: ${probe.offset}` testId="offset"
+        text `Intl timeZone: ${probe.zone}` testId="zone"

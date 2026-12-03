@@ -14,5 +14,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`android-route-gesture-bar`](android-route-gesture-bar): expo/exact#2691
 - [`android-drag-clock`](android-drag-clock): Android: `clock +N` after a scroller drag is refused, "the clock cannot go backwards"
 - [`android-opacity-row-text`](android-opacity-row-text): Android: in a scroll, a row with opacity below 1 and a picture cuts the text after the picture
+- [`agent-date-time-zone`](agent-date-time-zone): Android and web: under the agent, `Date` in a data module keeps the device's time zone, not the session's UTC
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.
