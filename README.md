@@ -18,5 +18,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`two-finger-pointer`](two-finger-pointer): a second touch is not its own pointer: iOS repeats the id, Android cancels the first, the web drops it
 - [`ios-fixed-under-scroll`](ios-fixed-under-scroll): iOS: in a route, a fixed overlay after a scroll is drawn and hit under the scroll's content
 - [`web-map-inset`](web-map-inset): web: an `exact-map` with `position="absolute" inset=0` is 0 high
+- [`warning-cap-hidden`](warning-cap-hidden): text builds and `.exact/warnings-<host>.txt` drop warnings past the first 20 without saying so
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.

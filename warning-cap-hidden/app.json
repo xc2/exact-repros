@@ -1,0 +1,20 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "warningcap",
+  "short_name": "warningcap",
+  "id": "com.example.warningcap",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.warningcap",
+    "name": "warningcap"
+  },
+  "host": {
+    "web": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

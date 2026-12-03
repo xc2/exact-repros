@@ -1,0 +1,56 @@
+// `step` assigns `count`, then calls `show`, which reads it: analyze-read-after-assign.
+// The 21 buttons below each earn lower-button-unlabelled, which ranks ahead of it.
+component Readassign
+  state count = 0
+  state shown = 0
+  action show
+    shown = count
+  action step
+    count = count + 1
+    show()
+  view
+    main testId="root"
+      button press=step testId="step"
+        text `${count}/${shown}` testId="value"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
+      button press=step
+        image "symbol:star"
