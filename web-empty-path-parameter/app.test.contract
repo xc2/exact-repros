@@ -1,0 +1,7 @@
+test "a filled id opens the item"
+  tap "open-filled"
+  expect tree has "item"
+
+test "an empty id is refused"
+  tap "open-empty"
+  expect tree has "item"

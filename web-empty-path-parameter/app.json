@@ -1,0 +1,20 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "Empty Path Parameter",
+  "short_name": "Empty Path Parameter",
+  "id": "com.example.emptypathparameter",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.emptypathparameter",
+    "name": "Empty Path Parameter"
+  },
+  "host": {
+    "web": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}
