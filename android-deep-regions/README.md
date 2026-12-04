@@ -15,3 +15,5 @@ On Android the process dies about 1 s after launch with SIGSEGV on the `exact` t
 - `state screen = 21` launches; 22 or more crashes.
 - Launching on screen 1 and then tapping "Last" (screen 30) works.
 - Giving the Android owner thread an 8 MiB stack, as the Apple owner thread has, makes both tests pass.
+
+Reported as expo/exact#3314.
