@@ -20,5 +20,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`web-map-inset`](web-map-inset): web: an `exact-map` with `position="absolute" inset=0` is 0 high
 - [`warning-cap-hidden`](warning-cap-hidden): text builds and `.exact/warnings-<host>.txt` drop warnings past the first 20 without saying so
 - [`android-deep-regions`](android-deep-regions): Android: launching on a branch about 22 deep in an `if` / `else if` chain overflows the `exact` thread's stack (expo/exact#3314)
+- [`stdout-pipe-truncated`](stdout-pipe-truncated): `contract build --json` is cut off when stdout is a pipe
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.

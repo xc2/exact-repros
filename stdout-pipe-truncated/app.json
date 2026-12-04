@@ -1,0 +1,20 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "Truncate",
+  "short_name": "Truncate",
+  "id": "com.example.truncate",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.truncate",
+    "name": "Truncate"
+  },
+  "host": {
+    "web": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}
