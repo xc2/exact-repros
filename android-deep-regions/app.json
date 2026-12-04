@@ -1,0 +1,25 @@
+{
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "deepregions",
+  "short_name": "deepregions",
+  "id": "com.example.deepregions",
+  "start_url": "/",
+  "display": "standalone",
+  "app": {
+    "id": "com.example.deepregions",
+    "name": "deepregions"
+  },
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": ["iphone"]
+    },
+    "android": {}
+  },
+  "deploy": {
+    "store": {
+      "web": "0"
+    }
+  }
+}

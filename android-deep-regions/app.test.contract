@@ -1,0 +1,6 @@
+test "launch on the last screen"
+  expect tree has "screen-30"
+
+test "go to the first screen"
+  tap "first"
+  expect tree has "screen-1"
