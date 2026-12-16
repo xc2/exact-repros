@@ -1,0 +1,9 @@
+type Reading = { grouped: string, intl: string }
+component App:
+  resource value = readNumber() as shape Reading else empty()
+  view:
+    column padding=48 gap=12:
+      text `Locale: ${value.grouped}`
+      text `Intl: ${value.intl}`
+      text `Slate: ${formatNumber(12775, "decimal")}`
+      text (match failure(value) { case some(f) => f.message, case none => "" })
