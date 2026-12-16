@@ -1,0 +1,8 @@
+component App:
+  state total = 12775
+  action increment:
+    total = total + 1
+  view:
+    column padding=48:
+      text formatNumber(total, "decimal")
+      button "Add one" press=increment
