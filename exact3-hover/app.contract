@@ -1,0 +1,9 @@
+component App:
+  state count = 0
+  action add:
+    count = count + 1
+  view:
+    column padding="80px 20px":
+      button `Count: ${count}` press=add testId="add" appearance="none" background-color="#ebf4ff":
+        :hover:
+          background-color="#9ac6ff"
