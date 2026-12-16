@@ -1,0 +1,18 @@
+routes nav:
+  tab home "/"
+  tab saved "/saved"
+
+component Example:
+  action pick(name: string):
+    nav = select(nav, name)
+  view:
+    main navigationKey=`${top(nav).id}` width="100%" height="100%":
+      for t in nav.tabs key=t.name:
+        column role="tabpanel" id=`panel-${t.name}`:
+          for e in t.stack key=e.id:
+            column navigationKey=`${e.id}`:
+              text e.name
+      row role="tablist" appearance="none":
+        for t in nav.tabs key=t.name:
+          button role="tab" aria-controls=`panel-${t.name}` aria-selected=(nav.tab == t.name) press=pick(t.name):
+            text t.name

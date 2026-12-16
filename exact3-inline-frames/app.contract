@@ -1,0 +1,14 @@
+component Example:
+  state count = 0
+  action increment:
+    count = count + 1
+  view:
+    column padding=64 gap=24:
+      text testId="line":
+        text "Read the "
+        text "guide" href="https://example.com/" testId="guide"
+        text " or "
+        text "add one" role="button" press=increment testId="inline"
+      button press=increment testId="standalone":
+        text "Add one"
+      text `Count: ${count}`
