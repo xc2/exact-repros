@@ -2,7 +2,7 @@ component App:
   view:
     column padding="80px 0":
       scroll overflow-x="auto" overflow-y="hidden" padding="0 24px" scroll-padding="0 24px" scroll-snap-type="x mandatory":
-        row width="max-content" gap=12:
+        row gap=12:
           for label in ["One", "Two", "Three"] key=label:
             column width=240 height=100 background-color="#ebf4ff" scroll-snap-align="start":
               text label
