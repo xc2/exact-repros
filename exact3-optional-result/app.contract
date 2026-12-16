@@ -1,0 +1,6 @@
+component App:
+  resource sample = compare() as shape string else empty()
+  view:
+    column padding=40 gap=12 background-color="#FFFFFF" color="#151515":
+      text sample
+      text (match failure(sample) { case some(f) => f.message, case none => "" })

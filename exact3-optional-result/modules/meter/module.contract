@@ -1,0 +1,6 @@
+type Reading = {
+  value: number?,
+}
+
+module:
+  async measure(ready: bool) -> Reading

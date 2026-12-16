@@ -1,0 +1,1 @@
+{"name":"Reading","id":"org.example.reading","app":{"name":"Reading","id":"org.example.reading"},"host":{"ios":{"minimumOS":"17.0","deviceFamily":["iphone"]}},"packages":["local/meter"]}
