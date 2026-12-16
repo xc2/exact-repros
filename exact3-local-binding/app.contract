@@ -1,0 +1,4 @@
+component App:
+  resource height = shelfHeight(6.8) as shape number
+  view:
+    text `${height}` testId="height"

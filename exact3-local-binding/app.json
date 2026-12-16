@@ -1,0 +1,4 @@
+{
+  "app": { "id": "com.example.shelf", "name": "Shelf" },
+  "packages": ["local/shelf"]
+}

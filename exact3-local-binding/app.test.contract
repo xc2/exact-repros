@@ -1,0 +1,3 @@
+test "round a known height":
+  clock data
+  expect text "height" == "7"
