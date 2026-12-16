@@ -1,0 +1,10 @@
+component App:
+  resource page = readPage() as shape number else empty()
+  mutation advanced as shape number refreshes page
+  action advance:
+    send advanced = nextPage()
+  view:
+    column padding=48 gap=16 background-color="#FFFFFF":
+      text `Read: ${page}` testId="read"
+      text `Returned: ${advanced ?? 0}` testId="returned"
+      button "Next" press=advance testId="next"
