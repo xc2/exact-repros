@@ -1,0 +1,10 @@
+component App:
+  resource time = exactTime()
+  state sampled = 0
+  action sample:
+    sampled = time.epochAtZero + performanceNow()
+  view:
+    column padding=48 gap=16:
+      text `Launch: ${time.epochAtZero}`
+      button "Read clock" testId="sample" press=sample
+      text `Now: ${sampled}`
