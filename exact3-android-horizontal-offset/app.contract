@@ -1,0 +1,12 @@
+component App:
+  state offset = -1
+  action report(left: number, top: number):
+    offset = round(left)
+  view:
+    column padding=24 background-color="#FFFFFF" gap=12:
+      text `Last offset: ${offset}` testId="reading"
+      scroll width=240 height=120 overflow-x="auto" overflow-y="hidden" scrollLeft=240 scroll=report testId="rail":
+        row width=720 flex-shrink=0:
+          for label in ["One", "Two", "Three"] key=label:
+            column width=240 height=120 flex-shrink=0 background-color=(label == "Two" ? "#B4E8CB" : "#C2D5FF"):
+              text label testId=label
