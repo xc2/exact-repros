@@ -1,0 +1,8 @@
+component App:
+  state count = 0 persist
+  action add:
+    count = count + 1
+  view:
+    column padding="80px 20px" gap=12:
+      text `Count: ${count}` testId="value"
+      button "Add" press=add testId="add"
