@@ -1,0 +1,13 @@
+type Time = {
+  epochAtZero: number,
+  utcOffset: number,
+}
+component App:
+  resource time = exactTime() as shape Time else empty()
+  resource clock = readTime() as shape string else empty()
+  view:
+    column padding=36 gap=12 background-color="#FFFFFF" color="#151515":
+      text `Local: ${formatTime(time.epochAtZero, time.utcOffset, "short")}`
+      text `Offset: ${time.utcOffset}`
+      text clock
+      text (match failure(clock) { case some(f) => f.message, case none => "" })
