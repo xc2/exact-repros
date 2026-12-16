@@ -1,0 +1,10 @@
+component App:
+  state expanded = false
+  action show:
+    expanded = true
+  view:
+    column padding=80:
+      button "Show details" testId="show" press=show
+      if expanded:
+        p testId="details":
+          text "Details"
