@@ -1,0 +1,5 @@
+test "Advance beyond half":
+  tap "half"
+  expect text "status" == "Done: 3 of 6"
+  tap "thirds"
+  expect text "status" == "Done: 4 of 6"
