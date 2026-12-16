@@ -1,0 +1,19 @@
+component App:
+  state value = ""
+  state day = "2026-04-12"
+  action changeValue(v: string):
+    value = v
+  action pick(v: string):
+    day = v
+  view:
+    column background-color="#FFFFFF" color="#161616" width="100%" height="100%" padding=48 gap=16:
+      text "Transparent field"
+      column background-color="#F8CF68" height=48:
+        input value=value input=changeValue testId="plain" height=48 background-color="transparent" aria-label="First"
+      column background-color="#F8CF68" height=48:
+        input appearance="none" value=value input=changeValue testId="bare" height=48 background-color="transparent" aria-label="Second"
+      column background-color="#F8CF68" height=48:
+        input appearance="none" value=value input=changeValue testId="clear" height=48 background-color="rgba(255,255,255,0)" aria-label="Third"
+      text "Select a date"
+      input type="date" value=day change=pick input=pick testId="date" aria-label="Date" height=48
+      text `Selected: ${day}`
