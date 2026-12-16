@@ -1,0 +1,17 @@
+component App:
+  state selected = "none"
+  action jump(key: string):
+    selected = key
+    scrollIntoView("chapters", key, behavior="smooth")
+  action instant(key: string):
+    selected = key
+    scrollIntoView("chapters", key, block="start", behavior="instant")
+  view:
+    column padding="80px 16px" gap=12 height="100%":
+      button "Jump" press=jump("five") testId="jump"
+      button "Instant" press=instant("four") testId="instant"
+      text `Target: ${selected}` testId="target"
+      list id="chapters" virtualized=true estimated-item-height=250 listStyle="none" height=350 testId="chapters":
+        for chapter in ["one", "two", "three", "four", "five", "six"] key=chapter:
+          column height=250:
+            text `Chapter ${chapter}` testId=chapter
