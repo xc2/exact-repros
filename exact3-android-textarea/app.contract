@@ -1,0 +1,9 @@
+component App:
+  state draft = "FIRST Tgyjp\nFIRST Tgyjp\nFIRST Tgyjp"
+  action edit(value: string):
+    draft = value
+  view:
+    column padding="84px 20px" gap=36 background-color="#FFFFFF":
+      textarea value=draft input=edit rows=1 font-size=14 padding=8 aria-label="One row" testId="one"
+      textarea value=draft input=edit rows=1 font-size=14 padding=8 height=36 box-sizing="border-box" aria-label="With height" testId="tall"
+      textarea value=draft input=edit rows=1 font-size=14 aria-label="Default padding" testId="plain"
