@@ -1,0 +1,13 @@
+type Book = { title: string }
+component App:
+  resource book = lookup() as shape Book else empty()
+  state chosen = ""
+  action choose:
+    chosen = book.title
+  view:
+    column:
+      button appearance="none" press=choose disabled=!current(book):
+        :disabled:
+          background-color="#999999"
+        text "Choose"
+      text chosen
