@@ -1,0 +1,16 @@
+component App:
+  state sample = 0
+  action show(n: number):
+    sample = n
+  view:
+    column padding=48 gap=16:
+      button "Normal" press=show(1)
+      button "Tight" press=show(2)
+      button "Short" press=show(3)
+      text `Selected ${sample}`
+      if sample == 1:
+        text "A" font-size=12
+      if sample == 2:
+        text "A" font-size=12 line-height=1
+      if sample == 3:
+        text "A" font-size=12 line-height="9px"
