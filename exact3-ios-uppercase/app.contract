@@ -1,0 +1,8 @@
+component App:
+  state draft = ""
+  action edit(value: string):
+    draft = value.toUpperCase()
+  view:
+    column padding=100:
+      input value=draft input=edit aria-label="Code" testId="code"
+      text draft
