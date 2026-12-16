@@ -1,0 +1,12 @@
+routes nav:
+  tab home "/"
+  tab other "/other":
+    when allowed else redirect home
+
+component App:
+  state allowed = false
+  action visit:
+    allowed = true
+    nav = select(nav, "other")
+  view:
+    button top(nav).name press=visit
