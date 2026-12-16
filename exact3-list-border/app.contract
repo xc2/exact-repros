@@ -1,0 +1,6 @@
+component App:
+  state chosen = "blue"
+  state colors: string[2] = ["red", "green"]
+  view:
+    button "Other" border-width=1 border-style="solid"
+      border-color=(colors.includes(chosen) ? "#0066FF" : "#BBBBBB")
