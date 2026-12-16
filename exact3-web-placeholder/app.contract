@@ -1,0 +1,10 @@
+component App:
+  state invalid = false
+  action toggle:
+    invalid = !invalid
+  view:
+    column padding=20 gap=12:
+      button "Toggle error" press=toggle testId="toggle"
+      input aria-label="Unit" placeholder="Unit" testId="unit":
+        ::placeholder:
+          color=(invalid ? "#BC002D" : "#385169")
