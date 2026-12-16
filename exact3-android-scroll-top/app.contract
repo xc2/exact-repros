@@ -1,0 +1,12 @@
+component App:
+  state offset = 0
+  action move(to: number):
+    offset = to
+  view:
+    column background-color="#FFFFFF" padding=24 gap=12:
+      button "Go to 160" press=move(160) testId="down"
+      button "Return to 0" press=move(0) testId="up"
+      text `Requested: ${offset}` testId="request"
+      scroll height=160 overflow-y="auto" testId="window" scrollTop=offset:
+        for label in ["One", "Two", "Three", "Four", "Five", "Six"] key=label:
+          text label height=80 flex-shrink=0 testId=label
