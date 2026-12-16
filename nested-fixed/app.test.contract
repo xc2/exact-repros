@@ -1,0 +1,13 @@
+test "open both layers"
+  tap "open"
+  tap "next"
+  tap "pick"
+  expect state picked == true
+
+test "open both layers after dismissing the hint"
+  tap "dismiss"
+  tap "open"
+  tap "next"
+  expect tree has "pick"
+  tap "pick"
+  expect state picked == true

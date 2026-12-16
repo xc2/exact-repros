@@ -1,0 +1,29 @@
+component NestedFixed
+  state hint = true
+  state outer = false
+  state inner = false
+  state picked = false
+  action dismiss
+    hint = false
+  action showOuter
+    outer = true
+  action showInner
+    inner = true
+  action pick
+    picked = true
+  view
+    main padding=80
+      if hint
+        text "Hint"
+      button press=dismiss testId="dismiss"
+        text "Dismiss hint"
+      button press=showOuter testId="open"
+        text "Open"
+      if outer
+        column position="fixed" inset=0 background-color="#ddedff" justify-content="center" testId="outer"
+          button press=showInner testId="next"
+            text "Next"
+          if inner
+            column position="fixed" inset=0 background-color="#dcffdf" justify-content="center" testId="inner"
+              button press=pick testId="pick"
+                text "Pick"
