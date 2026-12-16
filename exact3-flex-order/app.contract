@@ -1,0 +1,5 @@
+component App:
+  view:
+    column:
+      text "Second" order=2
+      text "First" order=1
