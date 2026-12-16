@@ -1,0 +1,13 @@
+component App:
+  state color = "#FFFFFF"
+  action paint(value: string):
+    color = value
+  view:
+    column padding=48 gap=12:
+      button "Blue" press=paint("#0000FF") testId="blue"
+      button "Transparent" press=paint("transparent") testId="clear"
+      button "RGBA" press=paint("rgba(0,0,0,0)") testId="rgba"
+      button "Hex" press=paint("#00000000") testId="hex"
+      text color testId="status"
+      column border-color=color border-width=4 border-style="solid" color="#000000" padding=12:
+        text "Sample"
