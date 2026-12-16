@@ -1,0 +1,9 @@
+component App:
+  view:
+    column padding=24 background-color="#FFFFFF" gap=12:
+      text "No wrap"
+      text "A line with enough words to wrap over several rows." width=160 font-size=16 line-height="24px" white-space="nowrap" text-overflow="ellipsis" overflow="hidden" background-color="#DBEAFE" testId="nowrap"
+      text "Normal"
+      text "A line with enough words to wrap over several rows." width=160 font-size=16 line-height="24px" background-color="#DBEAFE" testId="normal"
+      text "One line clamp"
+      text "A line with enough words to wrap over several rows." width=160 font-size=16 line-height="24px" line-clamp=1 background-color="#DBEAFE" testId="clamp"
