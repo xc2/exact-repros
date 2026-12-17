@@ -1,0 +1,13 @@
+component App:
+  state query = ""
+  state presses = 0
+  action edit(value: string):
+    query = value
+  action search:
+    presses = presses + 1
+    focus("query")
+  view:
+    column padding=40 gap=16 background-color="#FFFFFF":
+      button "Focus field" press=search testId="focus"
+      input id="query" testId="field" value=query input=edit placeholder="Search" aria-label="Search" height=48
+      text `Presses: ${presses}`
