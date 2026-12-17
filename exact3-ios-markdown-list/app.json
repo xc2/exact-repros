@@ -1,0 +1,17 @@
+{
+  "app": {
+    "name": "Paragraph sample",
+    "id": "org.example.paragraphtail"
+  },
+  "host": {
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": [
+        "iphone"
+      ]
+    },
+    "android": {},
+    "web": {}
+  },
+  "web_live_markdown": true
+}

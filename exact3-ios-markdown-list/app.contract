@@ -1,0 +1,12 @@
+component App:
+  state lines = "1. Apricot\n2. Banana\n3. Cherry"
+  view:
+    column padding="40px 24px" gap=16 background-color="#FFFFFF" color="#111111":
+      text "Markdown"
+      text lines markup="markdown" font-size=16 line-height="22px" testId="case0"
+      text "Markdown with pre-line"
+      text lines markup="markdown" white-space="pre-line" font-size=16 line-height="22px" testId="case1"
+      text "Plain with pre-line"
+      text lines white-space="pre-line" font-size=16 line-height="22px" testId="case2"
+      text "Plain"
+      text lines font-size=16 line-height="22px" testId="case3"
