@@ -1,0 +1,17 @@
+component App:
+  state alternate = false
+  action swap:
+    alternate = !alternate
+  view:
+    column padding="80px 32px" gap=10 background-color="#FFFFFF":
+      text "SVG literal"
+      image "assets/diamond.svg" alt="" width=48 height=48 testId="literal"
+      text "SVG conditional"
+      image (alternate ? "assets/two.svg" : "assets/one.svg") alt="" width=48 height=48 testId="conditional"
+      text "PNG literal"
+      image "assets/diamond.png" alt="" width=48 height=48 testId="png"
+      text "Inline SVG"
+      svg width=48 height=48 viewBox="0 0 48 48":
+        path d="M 24 0 L 48 24 L 24 48 L 0 24 Z" fill="#1659DE"
+      button "Swap" press=swap testId="swap"
+      text (alternate ? "Second" : "First")
