@@ -1,0 +1,10 @@
+component App:
+  state unavailable = false
+  action failed(message: string):
+    unavailable = true
+  view:
+    column:
+      if unavailable:
+        text "Photo unavailable"
+      else:
+        image "https://example.invalid/photo.png" width=100 height=100 error=failed
