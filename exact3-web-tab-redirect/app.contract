@@ -1,0 +1,27 @@
+routes nav:
+  tab home "/"
+  tab library "/library":
+    detail "/library/detail":
+      when available else redirect home
+
+component App:
+  state available = true
+  state count = 0
+  action visit:
+    nav = select(nav, "library")
+  action inspect:
+    nav = push(nav, path("detail"))
+  action remove:
+    available = false
+  action increment:
+    count = count + 1
+  view:
+    column gap=16 padding=24:
+      text top(nav).name
+      if top(nav).name == "home":
+        button "Library" press=visit
+        button `Count: ${count}` press=increment
+      elif top(nav).name == "library":
+        button "Details" press=inspect
+      else:
+        button "Remove" press=remove
