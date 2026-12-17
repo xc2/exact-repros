@@ -1,0 +1,12 @@
+component App:
+  state shown = false
+  state query = ""
+  action edit(value: string):
+    query = value
+  action toggle:
+    shown = !shown
+  view:
+    column padding=40 gap=16 background-color="#FFFFFF":
+      button "Toggle field" press=toggle testId="toggle"
+      if shown:
+        input value=query input=edit autofocus=true placeholder="Search" aria-label="Search" testId="field" height=48
