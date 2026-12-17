@@ -1,0 +1,16 @@
+component App:
+  state left = 96
+  action change:
+    left = 192
+  view:
+    column padding-top=110 gap=24 align-items="center" background-color="#FFFFFF":
+      scroll width=96 height=80 overflow-x="auto" overflow-y="hidden" scrollLeft=96 testId="initial":
+        row:
+          for label in ["A", "B", "C"] key=label:
+            text label width=96 height=80 flex-shrink=0 text-align="center" testId=label
+      scroll width=96 height=80 overflow-x="auto" overflow-y="hidden" scrollLeft=left testId="bound":
+        row:
+          for name in ["D", "E", "F"] key=name:
+            text name width=96 height=80 flex-shrink=0 text-align="center" testId=name
+      button "Change" press=change testId="change" height=64
+      text `Requested: ${left}`
