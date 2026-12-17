@@ -1,0 +1,6 @@
+type Delivery = { seq: number }
+
+component App:
+  resource delivery = exactDelivery() as shape Delivery
+  view:
+    text `Bundle ${delivery.seq}`
