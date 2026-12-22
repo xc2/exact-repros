@@ -1,0 +1,8 @@
+component App:
+  view:
+    column padding="80px 0" background-color="#FFFFFF":
+      scroll overflow-x="auto" overflow-y="hidden":
+        row gap=12:
+          for label in ["One", "Two", "Three", "Four"] key=label:
+            column width=240 height=100 flex-shrink=0 background-color="#D6E8FF":
+              text label
