@@ -1,0 +1,25 @@
+component App:
+  state alone = 0
+  state inline = 0
+  state wrapped = 0
+  action pressAlone:
+    alone = alone + 1
+  action pressInline:
+    inline = inline + 1
+  action pressWrapped:
+    wrapped = wrapped + 1
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      text "Press alone" role="button" press=pressAlone color="#C2185B" testId="alone"
+      text `alone: ${alone}` testId="alone-count"
+      text testId="sentence":
+        text "Please "
+        text "press here" role="button" press=pressInline color="#C2185B" testId="inline"
+      text `inline: ${inline}` testId="inline-count"
+      text testId="long-sentence":
+        text "This sentence is long enough to need a second line, so please "
+        text "press these words here" role="button" press=pressWrapped color="#C2185B" testId="wrapped"
+      text `wrapped: ${wrapped}` testId="wrapped-count"
+      text testId="link-sentence":
+        text "Or "
+        text "open example.com" href="https://example.com/" color="#C2185B" testId="link"
