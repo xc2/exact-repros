@@ -1,0 +1,10 @@
+font "Poppins":
+  400 = "assets/Poppins-Regular.ttf"
+  500 = "assets/Poppins-Medium.ttf"
+
+component App:
+  view:
+    column padding="100px 24px" gap=24 align-items="flex-start" background-color="#FFFFFF" color="#172738" font-family="Poppins" font-size=32:
+      text "One two three" background-color="#DCEBFF" font-weight=400 testId="text400"
+      text "One two three" background-color="#DCEBFF" font-weight=500 testId="text500"
+      text "One two three" role="heading" aria-level=1 font-size=32 background-color="#DCEBFF" font-weight=500 testId="heading500"
