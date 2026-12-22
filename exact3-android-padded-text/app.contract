@@ -1,0 +1,5 @@
+component App:
+  view:
+    column gap=16 padding="80px 20px" background-color="#FFFFFF" align-items="flex-start":
+      text "5" padding="20px 40px" background-color="#D6E8FF" font-size=20
+      text "Long words wrap" overflow-wrap="anywhere"
