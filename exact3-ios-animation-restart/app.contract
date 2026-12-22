@@ -1,0 +1,16 @@
+keyframes enter:
+  from opacity=0 translate="0 60px"
+
+component App:
+  state changed = false
+  action change:
+    changed = !changed
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738":
+      button "Change" press=change testId="change"
+      text "radius" font-size=16
+      column width=200 height=80 background-color="#4C8BF5" border-radius=(changed ? "24px 24px 0 0" : "24px") animation="enter 2s linear both" testId="radius"
+      text "color" font-size=16
+      column width=200 height=80 border-radius=24 background-color=(changed ? "#F58B4C" : "#4C8BF5") animation="enter 2s linear both" testId="color"
+      text "height" font-size=16
+      column width=200 height=(changed ? 100 : 80) border-radius=24 background-color="#4C8BF5" animation="enter 2s linear both" testId="height"
