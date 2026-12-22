@@ -1,0 +1,17 @@
+keyframes away:
+  0%, 100% translate="140px 0"
+
+keyframes hidden:
+  0%, 100% opacity=0
+
+component App:
+  view:
+    column padding="100px 24px" gap=40 background-color="#FFFFFF" color="#172738":
+      text "image, translate" font-size=16
+      image "assets/blue.png" alt="" width=80 height=80 box-shadow="0 4px 12px rgba(0, 0, 0, 0.6)" animation="away 1s linear infinite" testId="imageAway"
+      text "box, translate" font-size=16
+      column width=80 height=80 background-color="#4C8BF5" box-shadow="0 4px 12px rgba(0, 0, 0, 0.6)" animation="away 1s linear infinite" testId="boxAway"
+      text "image, opacity 0" font-size=16
+      image "assets/blue.png" alt="" width=80 height=80 box-shadow="0 4px 12px rgba(0, 0, 0, 0.6)" animation="hidden 1s linear infinite" testId="imageHidden"
+      text "box, opacity 0" font-size=16
+      column width=80 height=80 background-color="#4C8BF5" box-shadow="0 4px 12px rgba(0, 0, 0, 0.6)" animation="hidden 1s linear infinite" testId="boxHidden"
