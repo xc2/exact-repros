@@ -1,0 +1,14 @@
+component App:
+  state n = 0
+  action go:
+    n = n + 1
+  view:
+    column padding="90px 24px" gap=12 background-color="#FFFFFF" font-size=22 font-weight=700 color="#FFFFFF":
+      column padding=12 background-color="#0000FF" opacity=0.5 border-radius=20:
+        text "1 box, equal corners"
+      column padding=12 background-color="#0000FF" opacity=0.5 border-radius=20 border-bottom-right-radius=4:
+        text "2 box, one corner differs"
+      button appearance="none" press=go testId="button" padding=12 background-color="#0000FF" opacity=0.5:
+        text "3 button"
+      column padding=12 background-color="#0000FF":
+        text "4 no opacity"
