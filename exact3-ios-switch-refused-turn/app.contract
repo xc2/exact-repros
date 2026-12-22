@@ -1,0 +1,25 @@
+component App:
+  state a = true
+  state b = true
+  state c = true
+  state d = true
+  action setA(on: bool):
+    a = on
+  action setB(on: bool):
+    b = on
+  action setC(on: bool):
+    c = on
+  action keepC(on: bool):
+    c = on
+  action setD(key: string, on: bool):
+    d = on
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      input type="checkbox" switch checked=a change=setA aria-label="change only" testId="changeOnly"
+      text `change only: ${a ? "on" : "off"}` testId="a-state"
+      input type="checkbox" switch checked=b input=setB aria-label="input only" testId="inputOnly"
+      text `input only: ${b ? "on" : "off"}` testId="b-state"
+      input type="checkbox" switch checked=c input=keepC change=setC aria-label="both" testId="both"
+      text `both: ${c ? "on" : "off"}` testId="c-state"
+      input type="checkbox" switch checked=d change=setD("k") aria-label="change with an argument" testId="curried"
+      text `change with an argument: ${d ? "on" : "off"}` testId="d-state"
