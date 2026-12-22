@@ -1,0 +1,11 @@
+component App:
+  state presses = 0
+  action count:
+    presses = presses + 1
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      text "Press alone" role="button" press=count color="#C2185B" testId="alone"
+      text testId="sentence":
+        text "Or "
+        text "open example.com" href="https://example.com/" color="#C2185B" testId="link"
+      text `presses: ${presses}` testId="count"

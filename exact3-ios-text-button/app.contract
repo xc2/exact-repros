@@ -1,0 +1,13 @@
+component App:
+  state presses = 0
+  action count:
+    presses = presses + 1
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      text "1 text" testId="plain"
+      text "2 text, role and press" role="button" press=count testId="both"
+      text "3 text, role, press and color" role="button" press=count color="#C2185B" testId="color"
+      row:
+        text "4 the same in a row" role="button" press=count color="#C2185B" testId="row"
+      button "5 button" press=count color="#C2185B" testId="button"
+      text `presses: ${presses}` testId="count"
