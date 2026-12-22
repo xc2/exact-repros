@@ -1,0 +1,7 @@
+component App:
+  view:
+    column padding="100px 20px" gap=16 background-color="#FFFFFF" color="#172738":
+      text "Height only"
+      image "assets/bands.webp" height=36 align-self="flex-start" alt="Height only"
+      text "Width and height"
+      image "assets/bands.webp" width=150 height=36 align-self="flex-start" alt="Width and height"
