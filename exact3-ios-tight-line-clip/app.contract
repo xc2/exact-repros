@@ -1,0 +1,5 @@
+component App:
+  view:
+    column padding="100px 24px" gap=32 background-color="#FFFFFF" color="#172738":
+      text "gypsy right" font-size=48 line-height="48px" testId="tight"
+      text "gypsy right" font-size=48 line-height="64px" testId="loose"
