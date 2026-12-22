@@ -1,0 +1,11 @@
+font "Poppins" = "assets/Poppins-Regular.ttf"
+
+component App:
+  view:
+    row padding="100px 24px" gap=24 font-family="Poppins" font-size=32 line-height="48px" color="#111111":
+      text "One two three four" width=110 testId="wrapped"
+      column testId="single":
+        text "One"
+        text "two"
+        text "three"
+        text "four"
