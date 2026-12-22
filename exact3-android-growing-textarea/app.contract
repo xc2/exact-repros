@@ -1,0 +1,9 @@
+font "Poppins" = "assets/Poppins-Regular.ttf"
+
+component App:
+  state draft = ""
+  action edit(value: string):
+    draft = value
+  view:
+    column padding="100px 20px" background-color="#FFFFFF":
+      textarea value=draft input=edit rows=1 field-sizing="content" font-family="Poppins" font-size=14 padding=8 background-color="#EEF2F6" aria-label="Message" testId="message"
