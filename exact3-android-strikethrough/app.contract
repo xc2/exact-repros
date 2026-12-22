@@ -1,0 +1,5 @@
+component App:
+  view:
+    column padding="100px 20px" gap=16 background-color="#FFFFFF" color="#172738":
+      text "Plain $10.00" font-size=22
+      text "Struck $10.00" font-size=22 text-decoration="line-through"
