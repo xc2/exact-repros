@@ -1,0 +1,8 @@
+component App:
+  state saves = 0
+  action save:
+    saves = saves + 1
+  view:
+    column padding="100px 24px" gap=16 color="#111111":
+      button "Default" appearance="none" press=save background-color="#DDDDDD" testId="default"
+      button "Centered" appearance="none" press=save text-align="center" background-color="#DDDDDD" testId="centered"
