@@ -1,0 +1,9 @@
+component App:
+  state picked = ["A"]
+  action pick(name: string):
+    picked = [name]
+  view:
+    column gap=12 padding=48:
+      for name in ["A", "B"] key=name:
+        button press=pick(name) padding=16 border=(picked.includes(name) ? "2px solid #d81b60" : "1px solid #90a4ae"):
+          text name
