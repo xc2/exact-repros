@@ -1,0 +1,13 @@
+component App:
+  state pin = ""
+  state capped = ""
+  action edit(v: string):
+    pin = v.replaceAll(" ", "").slice(0, 4)
+  action editCapped(v: string):
+    capped = v
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      input value=pin input=edit aria-label="Cut by the action" testId="pin" padding=12 font-size=20 color="#172738" background-color="#DCEBFF"
+      text `state: ${pin}` testId="pin-state"
+      input value=capped input=editCapped maxlength=4 aria-label="Cut by maxlength" testId="capped" padding=12 font-size=20 color="#172738" background-color="#DCEBFF"
+      text `state: ${capped}` testId="capped-state"
