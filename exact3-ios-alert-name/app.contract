@@ -1,0 +1,19 @@
+component App:
+  state sent = false
+  action send:
+    sent = true
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      button press=send testId="send":
+        text "Send"
+      if sent:
+        text "We could not send it. Try again." role="alert" testId="alertPlain"
+        text role="alert" testId="alertParts":
+          text "We could not send it. "
+          text "Try again." font-weight=700
+        text role="status" testId="statusParts":
+          text "Saved "
+          text "just now." font-weight=700
+        text testId="noRole":
+          text "We could not send it. "
+          text "Try again." font-weight=700
