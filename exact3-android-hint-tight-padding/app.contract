@@ -1,0 +1,19 @@
+component App:
+  state a = ""
+  state b = ""
+  state c = "Typed, 40 high"
+  state d = ""
+  action editA(v: string):
+    a = v
+  action editB(v: string):
+    b = v
+  action editC(v: string):
+    c = v
+  action editD(v: string):
+    d = v
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738":
+      input value=a input=editA placeholder="Hint, 48 high" aria-label="roomyHint" testId="roomyHint" padding="14px 0" height=48 border-width=0 box-sizing="border-box" font-size=14 background-color="#DCEBFF"
+      input value=b input=editB placeholder="Hint, 40 high" aria-label="tightHint" testId="tightHint" padding="14px 0" height=40 border-width=0 box-sizing="border-box" font-size=14 background-color="#DCEBFF"
+      input value=c input=editC placeholder="Hint" aria-label="tightText" testId="tightText" padding="14px 0" height=40 border-width=0 box-sizing="border-box" font-size=14 background-color="#DCEBFF"
+      input value=d input=editD placeholder="Hint, 40 high, no padding" aria-label="noPadHint" testId="noPadHint" padding=0 height=40 border-width=0 box-sizing="border-box" font-size=14 background-color="#DCEBFF"
