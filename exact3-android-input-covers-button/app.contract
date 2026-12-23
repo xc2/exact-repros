@@ -1,0 +1,12 @@
+component App:
+  state text = "Hello"
+  action edit(v: string):
+    text = v
+  action clear:
+    text = ""
+  view:
+    main padding="80px 24px":
+      row position="relative" align-items="center" height=48 background-color="#EEF2F6":
+        input value=text input=edit aria-label="Message" width="100%" height=48 border-width=0 background-color="transparent" font-size=16
+        button appearance="none" press=clear position="absolute" right=0 top=0 width=72 height=48 background-color="#FFD9E3" testId="clear":
+          text "Clear" font-size=16
