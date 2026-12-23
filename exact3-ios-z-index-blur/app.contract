@@ -1,0 +1,22 @@
+component App:
+  view:
+    main padding="80px 24px":
+      Field(name="raised", raises=true)
+      Field(name="flat", raises=false)
+
+component Field:
+  props:
+    name: string
+    raises: bool
+  state text = ""
+  state focused = false
+  action edit(v: string):
+    text = v
+  action focusIn:
+    focused = true
+  action focusOut:
+    focused = false
+  view:
+    column position="relative" z-index=(raises && text != "" ? 10 : 0) margin-bottom=24:
+      text `${name}: focused ${focused ? "yes" : "no"}` font-size=16 testId=`${name}-state`
+      input value=text input=edit focus=focusIn blur=focusOut aria-label=name testId=name autocapitalize="none" autocorrect="off" height=44 font-size=16
