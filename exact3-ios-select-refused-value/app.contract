@@ -1,0 +1,15 @@
+component App:
+  state fruit = "apple"
+  state picks = 0
+  // "Other" is refused: the value stays.
+  action pick(v: string):
+    picks = picks + 1
+    if v != "other":
+      fruit = v
+  view:
+    column padding="100px 24px" gap=24 background-color="#FFFFFF" color="#172738" font-size=20:
+      select value=fruit change=pick aria-label="Fruit" testId="fruit":
+        option "Apple" value="apple"
+        option "Pear" value="pear"
+        option "Other" value="other"
+      text `value: ${fruit}, picks: ${picks}` testId="state"
