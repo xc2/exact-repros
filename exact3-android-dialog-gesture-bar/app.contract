@@ -1,0 +1,7 @@
+component App:
+  view:
+    main padding="80px 24px":
+      button "Open" commandfor="sheet" command="show-modal" testId="open"
+      dialog id="sheet" aria-label="Sheet" closedby="any" background-color="#FFFFFF" testId="sheet":
+        column padding=24:
+          text "Look at the strip behind the gesture bar"
