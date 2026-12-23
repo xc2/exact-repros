@@ -1,0 +1,9 @@
+component App:
+  state text = "Centered"
+  action edit(v: string):
+    text = v
+  view:
+    main padding="80px 24px" display="flex" flex-direction="column" gap=16:
+      input value=text input=edit aria-label="Centered" text-align="center" height=48 font-size=16 background-color="#EEF2F6"
+      input value="" input=edit aria-label="Centered hint" placeholder="Centered hint" text-align="center" height=48 font-size=16 background-color="#EEF2F6"
+      input value=text input=edit aria-label="Right" text-align="right" height=48 font-size=16 background-color="#EEF2F6"
