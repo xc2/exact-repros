@@ -1,0 +1,10 @@
+test "Date follows the session's default zone, UTC":
+  expect text "zone" == "zone: UTC"
+  expect text "hours" == "hours: 17"
+  expect text "offset" == "offset: 0"
+
+test "Date follows time-zone":
+  time-zone "America/Los_Angeles"
+  expect text "zone" == "zone: America/Los_Angeles"
+  expect text "hours" == "hours: 10"
+  expect text "offset" == "offset: 420"

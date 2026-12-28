@@ -1,0 +1,17 @@
+type Probe = {
+  hours: number,
+  offset: number,
+}
+
+type Time = {
+  timeZone: string,
+}
+
+component App:
+  resource probe = probe(1754762011000) as shape Probe
+  resource time = exactTime() as shape Time
+  view:
+    column:
+      text `zone: ${time.timeZone}` testId="zone"
+      text `hours: ${probe.hours}` testId="hours"
+      text `offset: ${probe.offset}` testId="offset"
