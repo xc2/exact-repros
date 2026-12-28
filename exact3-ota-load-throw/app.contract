@@ -1,0 +1,15 @@
+type Delivery = {
+  seq: number,
+}
+
+type Hello = {
+  text: string,
+}
+
+component App:
+  resource delivery = exactDelivery() as shape Delivery
+  resource hello = loadHello() as shape Hello else empty()
+  view:
+    column padding="96px 16px" gap=12:
+      text `seq ${delivery.seq.toString()}` testId="seq"
+      text `hello: ${hello.text}` testId="hello"

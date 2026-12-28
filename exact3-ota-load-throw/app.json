@@ -1,0 +1,4 @@
+{
+  "app": { "name": "OTA load throw", "id": "com.example.otathrow" },
+  "host": { "ios": {}, "android": {} }
+}
