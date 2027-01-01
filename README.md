@@ -23,5 +23,6 @@ Minimal reproductions for [expo/exact](https://github.com/expo/exact) issues, on
 - [`stdout-pipe-truncated`](stdout-pipe-truncated): `contract build --json` is cut off when stdout is a pipe (expo/exact#3315)
 - [`web-empty-path-parameter`](web-empty-path-parameter): a route with an empty path parameter is refused silently, and `test` doesn't say so (expo/exact#2783)
 - [`nested-fixed`](nested-fixed): Exact 2 on iOS and Android: dismissing a hint before opening two fixed layers leaves the inner one at 0 × 0
+- [`exact3-search-hint-swap`](exact3-search-hint-swap): iOS: a system search hint stays low after a hint with tall marks
 
 Each app finds Exact at `../../exact` (a checkout of expo/exact next to this repo) unless `EXACT` names another checkout.
